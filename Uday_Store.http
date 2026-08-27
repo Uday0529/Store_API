@@ -1,0 +1,6 @@
+@Uday_Store_HostAddress = http://localhost:5089
+
+GET {{Uday_Store_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
